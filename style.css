@@ -179,6 +179,45 @@ h1 { font-size: clamp(70px,11.5vw,166px); line-height: .83; letter-spacing: -.09
   .contact-bottom, .footer-bottom { flex-direction: column; }
   .footer-bottom { gap: 13px; }
 }
+
+/* VYORA FEATURED VIDEO PLAYER */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const video = document.getElementById(
+    "vyoraFeaturedVideo"
+  );
+
+  const playButton = document.getElementById(
+    "vyoraPlayButton"
+  );
+
+  if (!video || !playButton) return;
+
+  playButton.addEventListener("click", function () {
+    if (video.paused) {
+      video.play().catch(function () {
+        playButton.classList.remove("is-hidden");
+      });
+    } else {
+      video.pause();
+    }
+  });
+
+  video.addEventListener("play", function () {
+    playButton.classList.add("is-hidden");
+  });
+
+  video.addEventListener("pause", function () {
+    playButton.classList.remove("is-hidden");
+  });
+
+  video.addEventListener("ended", function () {
+    playButton.classList.remove("is-hidden");
+  });
+
+});
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
