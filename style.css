@@ -217,6 +217,25 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
 });
+     .brand-logo {
+    width: 130px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+}
+
+.footer-logo {
+    width: 220px;
+    height: 145px;
+    object-fit: contain;
+    display: block;
+}
+
+.brand,
+.footer-brand {
+    display: inline-flex;
+    align-items: center;
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
