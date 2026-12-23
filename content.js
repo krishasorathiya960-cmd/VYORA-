@@ -9,7 +9,7 @@ const VYORA_CONTENT = {
     tagline: "Creativity with Character.",
     // Your current logo is in the ROOT folder beside index.html.
     // If you later move it into an images folder, change this to "./images/your-logo.webp".
-    logo: "./vyora-logo.webp",
+    logo: "logo.jpg",
     announcement: "INDEPENDENT DESIGN STUDIO · OPEN FOR SELECT PROJECTS",
     year: "auto"
   },
